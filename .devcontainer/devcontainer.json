@@ -1,0 +1,31 @@
+{
+  "name": "Node.js & TypeScript",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:0-20-bullseye",
+  "features": {
+    "ghcr.io/devcontainers/features/bun:1": {}
+  },
+  "forwardPorts": [
+    3000
+  ],
+  "postCreateCommand": "bun install",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.shell.linux": "/bin/bash"
+      },
+      "extensions": [
+        "eamodio.gitlens",
+        "esbenp.prettier-vscode",
+        "dbaeumer.vscode-eslint",
+        "oderwat.indent-rainbow",
+        "ms-vsliveshare.vsliveshare",
+        "orta.vscode-jest",
+        "ms-python.python",
+        "hashicorp.terraform",
+        "dsznajder.es7-react-js-snippets",
+        "rebornix.ruby",
+        "ms-vscode.vscode-node-azure-pack"
+      ]
+    }
+  }
+}
